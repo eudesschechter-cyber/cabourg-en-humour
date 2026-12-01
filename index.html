@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cabourg en Humour · Festival d'humour · Octobre 2027</title>
+  <meta name="description" content="Cabourg en Humour, le festival de stand-up et d'impro à l'échelle d'une ville. 4e édition en octobre 2027. On peut rire partout !">
+
+  <!-- Polices Google : Bebas Neue (titres, comme le dossier de presse) et Poppins (textes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== 1. EN-TÊTE ===================== -->
+  <header class="entete">
+    <a href="#accueil" class="entete__logo"><img src="images/logo.png" alt="Cabourg en Humour"></a>
+    <button class="entete__burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="entete__nav">
+      <a href="#histoire">Le festival</a>
+      <a href="#formats">Les spectacles</a>
+      <a href="#lieux">Les lieux</a>
+      <a href="#photos">Photos</a>
+      <a href="#contact">Contact</a>
+      <a href="#billetterie" class="bouton bouton--jaune">Billetterie</a>
+    </nav>
+  </header>
+
+  <!-- ===================== 2. ACCUEIL (le grand visuel) ===================== -->
+  <section class="accueil" id="accueil">
+    <div class="accueil__texte">
+      <span class="sticker"><span class="sticker__num">4<sup>e</sup></span><span class="sticker__txt">édition</span></span>
+      <h1>Cabourg<br>en Humour</h1>
+      <!-- À COMPLÉTER : remplacer par les vraies dates quand elles seront fixées, ex. "Du 21 au 23 octobre 2027" -->
+      <p class="accueil__dates">Octobre 2027 · dates bientôt dévoilées</p>
+      <p class="accueil__accroche">Le festival de stand-up et d'impro à l'échelle d'une ville.</p>
+      <div class="accueil__boutons">
+        <a href="https://www.instagram.com/cabourgenhumour/" class="bouton bouton--marine" target="_blank" rel="noopener">Être prévenu·e sur Instagram</a>
+        <a href="#histoire" class="bouton bouton--blanc">Découvrir le festival</a>
+      </div>
+    </div>
+    <img class="accueil__illustration" src="images/scene-plage.png"
+         alt="Illustration : un humoriste en maillot rayé au micro sur la digue de Cabourg, devant le Grand Hôtel, une mamie qui le pointe du doigt et une mouette">
+  </section>
+
+  <!-- ===================== 3. L'HISTOIRE ===================== -->
+  <section class="section section--marine" id="histoire">
+    <div class="conteneur conteneur--etroit apparait">
+      <h2 class="titre titre--jaune">Tout est parti… d'une blague !</h2>
+      <p>Tout a démarré en <strong>avril 2022</strong> d'une envie : organiser une soirée d'humour dans un bar à vin. 40 spectateurs, 5 humoristes, de l'enthousiasme, du rire : une belle soirée.</p>
+      <p>5 ans plus tard, l'envie a fait son chemin ! Toute l'équipe de Cabourg en Humour travaille à deux missions : <strong>rassembler le plus grand nombre grâce au rire</strong> et <strong>mettre notre ville de cœur, Cabourg, au centre du projet</strong>.</p>
+      <p>Nous sommes convaincus que <strong>l'humour est un art majeur</strong>, qui doit être célébré sous toutes ses formes (stand-up et impro) et partout. D'où un festival non pas à l'échelle d'un lieu, mais à celle d'une ville.</p>
+      <p class="bandeau">On peut rire partout !</p>
+    </div>
+    <img class="illustration-bas" src="images/mamie-chien.png" alt="Illustration : une mamie à quatre pattes tenue en laisse par son chien">
+  </section>
+
+  <!-- ===================== 4. UN FESTIVAL QUI GRANDIT ===================== -->
+  <section class="section section--rose" id="chiffres">
+    <div class="conteneur">
+      <h2 class="titre">Un festival qui grandit</h2>
+      <div class="colonnes-chiffres apparait">
+        <div class="colonne" style="--hauteur: 330px">
+          <span class="colonne__annee">2024</span>
+          <ul>
+            <li><b>2</b> jours</li><li><b>4</b> spectacles</li><li><b>6</b> artistes</li><li><b>130</b> festivaliers</li>
+          </ul>
+        </div>
+        <div class="colonne" style="--hauteur: 380px">
+          <span class="colonne__annee">2025</span>
+          <ul>
+            <li><b>2</b> jours</li><li><b>4</b> spectacles</li><li><b>10</b> artistes</li><li><b>470</b> festivaliers</li>
+          </ul>
+        </div>
+        <div class="colonne" style="--hauteur: 430px">
+          <span class="colonne__annee">2026</span>
+          <ul>
+            <li><b>3</b> jours</li><li><b>7</b> spectacles</li><li><b>14</b> artistes</li><li><b>550</b> festivaliers</li>
+          </ul>
+        </div>
+        <div class="colonne colonne--mystere" style="--hauteur: 480px">
+          <span class="colonne__annee">2027</span>
+          <p class="colonne__mystere">?</p>
+          <p>Encore plus de rires.<br>Rendez-vous en octobre !</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. LES SPECTACLES ===================== -->
+  <section class="section section--creme" id="formats">
+    <div class="conteneur">
+      <h2 class="titre">Des spectacles tous différents</h2>
+      <p class="intro">Deux ambitions : fêter l'humour sous toutes ses formes, et proposer des shows de qualité qui ne se ressemblent pas.</p>
+      <div class="cartes">
+        <article class="carte apparait">
+          <img src="images/scene-lumieres.jpg" alt="Une humoriste sur scène sous les projecteurs">
+          <span class="etiquette etiquette--rose">Les galas</span>
+          <p>Les grandes soirées du festival, avec des têtes d'affiche du stand-up et de l'impro, dans les plus beaux lieux de Cabourg.</p>
+        </article>
+        <article class="carte apparait">
+          <img src="images/comedy-club-bar.jpg" alt="Un humoriste joue dans un bar devant un public attablé">
+          <span class="etiquette etiquette--orange">Les comedy clubs</span>
+          <p>Du stand-up au plus près du public, dans les bars et restaurants de la ville. Un verre, une table, et des fous rires.</p>
+        </article>
+        <article class="carte apparait">
+          <img src="images/troupe-plage.jpg" alt="La troupe pose en riant sur la plage devant le Grand Hôtel">
+          <span class="etiquette etiquette--jaune">La troupe</span>
+          <p>Des comédiennes et comédiens sélectionnés qui tournent dans tous nos comedy clubs, puis se retrouvent pour leur propre gala.</p>
+        </article>
+        <article class="carte apparait">
+          <img src="images/gala-grand-hotel.jpg" alt="Un spectacle d'impro dans un salon du Grand Hôtel">
+          <span class="etiquette etiquette--rose">Les ateliers d'impro</span>
+          <p>Envie de monter sur scène ? Nos ateliers vous font goûter à l'improvisation, sans filet et dans la bonne humeur.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. LES LIEUX ===================== -->
+  <section class="section section--marine balustrade-haut" id="lieux">
+    <div class="conteneur">
+      <h2 class="titre titre--jaune">Partout dans Cabourg</h2>
+      <p class="intro">C'est l'ADN du festival : on peut rire partout ! En 2026, on a joué dans 7 lieux emblématiques de la ville.</p>
+      <!-- À METTRE À JOUR quand les lieux 2027 seront connus -->
+      <ol class="lieux apparait">
+        <li><span class="pastille pastille--orange"><i>1</i></span><b>Le Biquet's</b><small>Restaurant</small></li>
+        <li><span class="pastille pastille--orange"><i>2</i></span><b>Le Mini-Golf</b><small>Mini-golf et bar</small></li>
+        <li><span class="pastille pastille--orange"><i>3</i></span><b>La Champagne-Ardenne</b><small>Restaurant</small></li>
+        <li><span class="pastille pastille--orange"><i>4</i></span><b>Le Carpedien</b><small>Restaurant et bar</small></li>
+        <li><span class="pastille"><i>5</i></span><b>Le Gatsby</b><small>Boîte de nuit</small></li>
+        <li><span class="pastille"><i>6</i></span><b>Le Grand Hôtel</b><small>Hôtel</small></li>
+        <li><span class="pastille"><i>7</i></span><b>La Sall'In</b><small>Théâtre</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== 7. PROGRAMMATION ===================== -->
+  <section class="section section--rose" id="programme">
+    <div class="conteneur conteneur--etroit apparait">
+      <h2 class="titre">La programmation 2027</h2>
+      <p class="grand-texte">On prépare la suite en coulisses… Les artistes seront dévoilés très bientôt !</p>
+      <p>En 2026, vous avez ri avec <strong>Tristan Lucas</strong>, <strong>Amandine Lourdel</strong>, <strong>Cab Cab</strong>, <strong>Patrick Chanfray</strong>, le duo d'impro <strong>Flonck</strong> et les 8 humoristes de la troupe du festival.</p>
+      <a href="https://www.instagram.com/cabourgenhumour/" class="bouton bouton--marine" target="_blank" rel="noopener">Suivre les annonces sur Instagram</a>
+    </div>
+  </section>
+
+  <!-- ===================== 8. PHOTOS ===================== -->
+  <section class="section section--creme" id="photos">
+    <div class="conteneur">
+      <h2 class="titre">Les éditions passées en images</h2>
+
+      <h3 class="galerie__annee">Édition 2026</h3>
+      <div class="galerie">
+        <img src="images/2026-salut-final.jpg" alt="Tous les artistes saluent ensemble sur la scène de la Sall'In" loading="lazy">
+        <img src="images/2026-flonck-saut.jpg" alt="Le duo Flonck bondit sur scène au Grand Hôtel" loading="lazy">
+        <img src="images/2026-troupe-mini-golf.jpg" alt="La troupe pose en riant au mini-golf, autour du petit phare" loading="lazy">
+        <img src="images/2026-troupe-fou-rire.jpg" alt="Fou rire de la troupe dans un bar" loading="lazy">
+        <img src="images/2026-sall-in-humoriste.jpg" alt="Un humoriste, bras levé, sous les lumières violettes de la Sall'In" loading="lazy">
+        <img src="images/2026-grand-hotel-salle.jpg" alt="La salle du Grand Hôtel pleine pour le gala d'impro" loading="lazy">
+        <img src="images/2026-comedy-club-mini-golf.jpg" alt="Comedy club au bar du mini-golf devant un public attablé" loading="lazy">
+        <img src="images/2026-flonck-orchidees.jpg" alt="Les deux improvisateurs de Flonck cachés derrière des orchidées" loading="lazy">
+        <img src="images/2026-sall-in-public.jpg" alt="Un humoriste descend dans le public de la Sall'In" loading="lazy">
+        <img src="images/2026-flonck-scene.jpg" alt="Flonck en pleine impro devant le public du Grand Hôtel" loading="lazy">
+      </div>
+      <p class="galerie__credit">Photos 2026 : Antoine Boissonot</p>
+
+      <h3 class="galerie__annee">Édition 2025</h3>
+      <div class="galerie">
+        <img src="images/troupe-salut.jpg" alt="Les artistes saluent ensemble sur scène">
+        <img src="images/humoriste-micro.jpg" alt="Une humoriste au micro dans un comedy club">
+        <img src="images/public-terrasse.jpg" alt="Le public rit en terrasse">
+        <img src="images/humoriste-scene.jpg" alt="Une humoriste sur scène dans la fumée des projecteurs">
+        <img src="images/comedy-club-salle.jpg" alt="Une salle de comedy club pleine">
+        <img src="images/humoriste-sall-in.jpg" alt="Un humoriste sur la scène de la Sall'In">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 9. BILLETTERIE ===================== -->
+  <section class="section section--jaune" id="billetterie">
+    <div class="conteneur conteneur--etroit apparait">
+      <h2 class="titre">Billetterie</h2>
+      <p class="grand-texte">La billetterie 2027 ouvrira avec l'annonce de la programmation.</p>
+      <div class="infos">
+        <a href="https://billetterie.cabourg.fr" target="_blank" rel="noopener" class="info">🎟️ <b>billetterie.cabourg.fr</b></a>
+        <span class="info">🏖️ <b>À l'Office de tourisme</b> de Cabourg</span>
+        <a href="https://www.instagram.com/cabourgenhumour/" target="_blank" rel="noopener" class="info">📸 <b>@cabourgenhumour</b></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 10. CONTACT ===================== -->
+  <section class="section section--marine" id="contact">
+    <div class="conteneur">
+      <h2 class="titre titre--jaune">Contact</h2>
+      <div class="contacts apparait">
+        <div class="contact">
+          <span class="etiquette etiquette--orange">Coordination festival</span>
+          <p><b>Maxime</b></p>
+          <p><b>Eudes</b></p>
+        </div>
+        <div class="contact">
+          <span class="etiquette etiquette--orange">Communication</span>
+          <p><b>Fanny</b></p>
+        </div>
+      </div>
+      <p class="email"><a href="mailto:cabourgenhumour@gmail.com">cabourgenhumour@gmail.com</a></p>
+
+      <h3 class="sous-titre">Merci à nos partenaires</h3>
+      <ul class="partenaires">
+        <li>Ville de Cabourg</li><li>Le Grand Hôtel</li><li>Le Gatsby</li><li>Le Biquet's</li><li>Le Carpedien</li>
+        <li>Golf Cabourg</li><li>La Champagne-Ardenne</li><li>K-Bèl Café-Théâtre</li><li>ici Normandie</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 11. PIED DE PAGE ===================== -->
+  <footer class="pied">
+    <img src="images/cheval.png" alt="" class="pied__cheval">
+    <p>© 2027 Cabourg en Humour · Fait avec beaucoup de rires à Cabourg</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

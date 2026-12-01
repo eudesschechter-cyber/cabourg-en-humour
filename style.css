@@ -1,0 +1,347 @@
+/* =========================================================
+   CABOURG EN HUMOUR · Feuille de style
+   Le CSS, c'est "l'habillage" du site : couleurs, tailles, placement.
+   ========================================================= */
+
+/* ---------- 1. LES COULEURS DU DOSSIER DE PRESSE ----------
+   On les déclare une seule fois ici. Pour changer une couleur
+   partout sur le site, il suffit de la changer à cet endroit. */
+:root {
+  --rose-vif: #ff339e;
+  --rose-clair: #ff9fc3;
+  --ciel: #ff98c1; /* = la couleur exacte du haut de l'illustration d'accueil */
+  --rose-pale: #ffe3ee;
+  --marine: #2a225b;
+  --jaune: #ffe900;
+  --orange: #ff7a1a;
+  --rouge: #f0094a;
+  --creme: #fff7ef;
+  --blanc: #ffffff;
+
+  --police-titre: "Bebas Neue", Impact, sans-serif;
+  --police-texte: "Poppins", Arial, sans-serif;
+}
+
+/* ---------- 2. LES BASES ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: var(--police-texte);
+  color: var(--marine);
+  background: var(--creme);
+  line-height: 1.6;
+  font-size: 17px;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+.conteneur { width: min(1100px, 100% - 32px); margin-inline: auto; }
+.conteneur--etroit { width: min(760px, 100% - 32px); text-align: center; }
+.section { padding: 90px 0; position: relative; }
+.section p + p { margin-top: 1em; }
+
+/* Fonds de section, en alternance pour donner du rythme */
+.section--marine { background: var(--marine); color: var(--blanc); }
+.section--rose   { background: var(--rose-pale); }
+.section--creme  { background: var(--creme); }
+.section--jaune  { background: var(--jaune); }
+
+/* ---------- 3. LES TITRES ---------- */
+.titre {
+  font-family: var(--police-titre);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  line-height: 1;
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--rose-vif);
+}
+.titre--jaune { color: var(--jaune); }
+.sous-titre {
+  font-family: var(--police-titre);
+  font-weight: 400;
+  font-size: 2rem;
+  text-align: center;
+  margin: 60px 0 20px;
+  color: var(--jaune);
+}
+.intro { text-align: center; max-width: 680px; margin: 0 auto 50px; }
+.grand-texte { font-size: 1.3rem; font-weight: 600; margin-bottom: 1em; }
+
+/* ---------- 4. BOUTONS, ÉTIQUETTES ET STICKERS ----------
+   Les étiquettes penchées reprennent le style du dossier de presse. */
+.bouton {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s;
+}
+.bouton:hover { transform: translateY(-3px) rotate(-2deg); }
+.bouton--jaune  { background: var(--jaune);  color: var(--marine); }
+.bouton--marine { background: var(--marine); color: var(--blanc); }
+.bouton--blanc  { background: var(--blanc);  color: var(--marine); }
+
+.etiquette {
+  display: inline-block;
+  font-family: var(--police-titre);
+  font-size: 1.7rem;
+  line-height: 1;
+  padding: 8px 14px 4px;
+  color: var(--blanc);
+  transform: rotate(-3deg);
+}
+.etiquette--rose   { background: var(--rouge); }
+.etiquette--orange { background: var(--orange); }
+.etiquette--jaune  { background: var(--jaune); color: var(--marine); }
+
+.sticker {
+  position: absolute;
+  top: 10px;
+  right: max(16px, 8vw);
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  background: var(--jaune);
+  color: var(--rouge);
+  font-family: var(--police-titre);
+  font-size: 1.9rem;
+  line-height: .95;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(12deg);
+  animation: balance 3s ease-in-out infinite;
+}
+.sticker__num { font-size: 3.4rem; line-height: .85; }
+.sticker__num sup { font-size: .45em; vertical-align: top; position: relative; top: .15em; }
+.sticker__txt { font-size: 1.5rem; line-height: 1; }
+
+.bandeau {
+  display: inline-block;
+  margin-top: 40px !important;
+  background: var(--rouge);
+  color: var(--blanc);
+  font-family: var(--police-titre);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1;
+  padding: 12px 24px 6px;
+  transform: rotate(-4deg);
+}
+
+/* ---------- 5. EN-TÊTE ---------- */
+.entete {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--marine);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 24px;
+}
+.entete__logo img { height: 52px; width: auto; }
+.entete__nav { display: flex; align-items: center; gap: 24px; }
+.entete__nav a { color: var(--blanc); text-decoration: none; font-weight: 600; }
+.entete__nav a:not(.bouton):hover { color: var(--jaune); }
+.entete__nav .bouton { color: var(--marine); padding: 10px 20px; }
+.entete__burger {
+  display: none;
+  background: none; border: 0;
+  color: var(--blanc); font-size: 2rem; cursor: pointer;
+}
+
+/* ---------- 6. ACCUEIL ---------- */
+.accueil {
+  position: relative;
+  background: var(--ciel);
+  text-align: center;
+  overflow: hidden;
+}
+/* Le dégradé ne couvre que la zone du texte et finit pile sur la couleur
+   du ciel du dessin : on passe du texte à l'illustration sans couture */
+.accueil__texte {
+  position: relative;
+  padding: 60px 16px 40px;
+  background: linear-gradient(180deg, var(--rose-vif) 0%, var(--ciel) 100%);
+}
+.accueil h1 {
+  font-family: var(--police-titre);
+  font-weight: 400;
+  color: var(--blanc);
+  font-size: clamp(4rem, 15vw, 9rem);
+  line-height: .85;
+  text-shadow: 4px 4px 0 var(--marine);
+}
+.accueil__dates {
+  font-family: var(--police-titre);
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  margin-top: 20px;
+}
+.accueil__accroche { font-weight: 600; margin-top: 6px; }
+.accueil__boutons {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+  margin-top: 30px;
+}
+.accueil__illustration { width: 100%; }
+
+/* ---------- 7. HISTOIRE ---------- */
+#histoire { padding-bottom: 0; }
+#histoire .conteneur { padding-bottom: 50px; }
+.illustration-bas { width: min(900px, 100%); margin-inline: auto; }
+
+/* ---------- 8. LES CHIFFRES (colonnes comme dans le dossier) ---------- */
+.colonnes-chiffres {
+  display: flex; align-items: flex-end; justify-content: center; gap: 20px;
+  padding-top: 30px;
+}
+.colonne {
+  position: relative;
+  flex: 1; max-width: 220px;
+  min-height: var(--hauteur);
+  background: linear-gradient(180deg, var(--rose-vif), #ffd3e4);
+  padding: 50px 12px 20px;
+  text-align: center;
+  color: var(--rouge);
+}
+.colonne__annee {
+  position: absolute; top: -22px; left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  background: var(--rouge); color: var(--blanc);
+  font-family: var(--police-titre); font-size: 2rem; line-height: 1;
+  padding: 8px 16px 4px;
+}
+.colonne ul { list-style: none; font-family: var(--police-titre); font-size: 1.3rem; color: var(--marine); }
+.colonne b { display: block; font-size: 2.6rem; line-height: 1; color: var(--rouge); font-weight: 400; margin-top: 6px; }
+.colonne--mystere { background: linear-gradient(180deg, var(--marine), #574a9e); color: var(--blanc); }
+.colonne--mystere .colonne__annee { background: var(--jaune); color: var(--marine); }
+.colonne__mystere {
+  font-family: var(--police-titre); font-size: 7rem; line-height: 1; color: var(--jaune);
+  animation: balance 2.5s ease-in-out infinite;
+}
+
+/* ---------- 9. CARTES DES SPECTACLES ---------- */
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+.carte {
+  background: var(--blanc);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 0 var(--marine);
+  transition: transform .25s;
+}
+.carte:hover { transform: rotate(-1.5deg) translateY(-6px); }
+.carte img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.carte .etiquette { margin: -20px 0 0 16px; position: relative; }
+.carte p { padding: 14px 20px 24px; font-size: .95rem; }
+
+/* ---------- 10. LES LIEUX ---------- */
+/* La "balustrade" de la digue de Cabourg, dessinée en code (SVG) */
+.balustrade-haut::before, .pied::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 60px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='60'%3E%3Crect width='56' height='60' fill='%23ff9fc3'/%3E%3Crect x='12' y='10' width='32' height='40' rx='16' fill='%232a225b'/%3E%3C/svg%3E") repeat-x;
+}
+#lieux { padding-top: 140px; }
+.lieux {
+  list-style: none;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;
+}
+.lieux li {
+  display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center;
+  background: rgba(255,255,255,.07);
+  border-radius: 14px;
+  padding: 16px;
+}
+.lieux b { font-family: var(--police-titre); font-weight: 400; font-size: 1.6rem; line-height: 1; color: var(--blanc); }
+.lieux small { grid-column: 2; color: var(--rose-clair); }
+.pastille {
+  grid-row: span 2;
+  width: 46px; height: 46px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--rouge);
+  display: grid; place-items: center;
+  font-family: var(--police-titre); font-size: 1.5rem;
+}
+.pastille--orange { background: var(--orange); }
+/* le chiffre reste droit dans la pastille penchée */
+.pastille i { font-style: normal; transform: rotate(45deg); }
+
+/* ---------- 11. GALERIE ---------- */
+/* Mosaïque : chaque photo garde sa forme d'origine, rien n'est recadré */
+.galerie { columns: 3; column-gap: 14px; }
+.galerie img { width: 100%; height: auto; margin-bottom: 14px; border-radius: 14px; break-inside: avoid; }
+.galerie__annee {
+  display: table;
+  margin: 40px auto 20px;
+  background: var(--marine); color: var(--jaune);
+  font-family: var(--police-titre); font-weight: 400; font-size: 1.8rem; line-height: 1;
+  padding: 8px 16px 4px;
+  transform: rotate(-3deg);
+}
+.galerie__credit { text-align: center; font-size: .85rem; opacity: .7; margin-top: 4px; }
+
+/* ---------- 12. BILLETTERIE ET CONTACT ---------- */
+.infos { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 20px; }
+.info {
+  background: var(--marine); color: var(--blanc);
+  border-radius: 999px; padding: 12px 22px;
+  text-decoration: none;
+}
+a.info:hover { background: var(--rouge); }
+
+.contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; text-align: center; }
+.contact p { margin-top: 18px; font-size: 1.1rem; }
+.contact a { color: var(--rose-clair); }
+.email { text-align: center; margin-top: 30px; font-size: 1.2rem; font-weight: 700; }
+.email a { color: var(--jaune); }
+
+.partenaires { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.partenaires li { border: 2px solid var(--rose-clair); border-radius: 999px; padding: 6px 16px; font-size: .9rem; }
+
+/* ---------- 13. PIED DE PAGE ---------- */
+.pied {
+  position: relative;
+  background: var(--marine); color: var(--rose-clair);
+  text-align: center;
+  padding: 90px 16px 30px;
+  font-size: .9rem;
+  border-top: 1px solid rgba(255,255,255,.1);
+}
+.pied__cheval { width: min(500px, 90%); margin: 0 auto 20px; }
+
+/* ---------- 14. PETITES ANIMATIONS ---------- */
+@keyframes balance {
+  0%, 100% { transform: rotate(8deg); }
+  50% { transform: rotate(16deg) scale(1.05); }
+}
+/* Les blocs .apparait glissent doucement quand on arrive dessus (voir script.js) */
+.apparait { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
+.apparait.visible { opacity: 1; transform: none; }
+
+/* Respecte les personnes qui ont désactivé les animations sur leur appareil */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .apparait { opacity: 1; transform: none; }
+}
+
+/* ---------- 15. VERSION TÉLÉPHONE ---------- */
+@media (max-width: 800px) {
+  .entete__burger { display: block; }
+  .entete__nav {
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 18px;
+    background: var(--marine);
+    padding: 24px;
+  }
+  .entete__nav.ouvert { display: flex; }
+
+  .sticker { position: static; margin: 0 auto 20px; width: 96px; height: 96px; }
+  .sticker__num { font-size: 2.7rem; }
+  .sticker__txt { font-size: 1.2rem; }
+  .section { padding: 70px 0; }
+
+  .colonnes-chiffres { display: grid; grid-template-columns: 1fr 1fr; height: auto; gap: 40px 14px; }
+  .colonne { min-height: 0; max-width: none; }
+
+  .galerie { columns: 2; }
+}
